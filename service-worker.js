@@ -1,4 +1,4 @@
-const CACHE_NAME = "macromint-v8";
+const CACHE_NAME = "macromint-v9";
 const STATIC_ASSETS = [
   "./index.html",
   "./styles.css",
